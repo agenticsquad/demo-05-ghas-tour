@@ -1,0 +1,17 @@
+{
+  "name": "demo-05-ghas-tour",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo repo for GHAS workshop — contains intentional vulnerabilities.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.4",
+    "mysql": "2.15.0",
+    "minimist": "1.2.0",
+    "axios": "0.18.0"
+  }
+}
